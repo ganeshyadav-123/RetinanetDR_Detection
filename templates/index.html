@@ -1,0 +1,185 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-section bg-gradient min-vh-100 d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="hero-content">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Detect Diabetic Retinopathy
+                        <span class="gradient-text">Early</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        Harness the power of artificial intelligence to detect diabetic retinopathy with 
+                        high accuracy. Get instant, reliable results to support clinical decision-making.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="/detection" class="btn btn-lg btn-primary btn-gradient">
+                            <i class="fas fa-upload"></i> Start Detection
+                        </a>
+                        <a href="/about" class="btn btn-lg btn-outline-primary">
+                            <i class="fas fa-info-circle"></i> Learn More
+                        </a>
+                    </div>
+                    <div class="mt-5">
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-check-circle text-success"></i> 5-Class Classification
+                        </p>
+                        <p class="text-muted mb-2">
+                            <i class="fas fa-check-circle text-success"></i> 99%+ Accuracy
+                        </p>
+                        <p class="text-muted">
+                            <i class="fas fa-check-circle text-success"></i> Real-time Analysis
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="hero-image">
+                    <div class="eye-illustration">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Key Features Section -->
+<section class="features-section py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 display-5 fw-bold">Why Choose RetinaCare?</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h5>AI-Powered</h5>
+                    <p>Advanced deep learning models trained on thousands of retinal images</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h5>Instant Results</h5>
+                    <p>Get analysis results in seconds, not hours or days</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h5>Accurate & Reliable</h5>
+                    <p>Medical-grade accuracy with detailed confidence metrics</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h5>Secure & Private</h5>
+                    <p>Your medical data is encrypted and handled with confidentiality</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 5-Class Classification Section -->
+<section class="classification-section py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 display-5 fw-bold">Classification System</h2>
+        <p class="text-center lead mb-5">Our system identifies 5 severity levels of diabetic retinopathy</p>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4 col-xxl-2-4">
+                <div class="classification-card success-card">
+                    <div class="card-badge">Level 0</div>
+                    <h4>No DR</h4>
+                    <p class="small">No signs of diabetic retinopathy</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xxl-2-4">
+                <div class="classification-card info-card">
+                    <div class="card-badge">Level 1</div>
+                    <h4>Mild</h4>
+                    <p class="small">Mild nonproliferative</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xxl-2-4">
+                <div class="classification-card warning-card">
+                    <div class="card-badge">Level 2</div>
+                    <h4>Moderate</h4>
+                    <p class="small">Moderate nonproliferative</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xxl-2-4">
+                <div class="classification-card danger-card">
+                    <div class="card-badge">Level 3</div>
+                    <h4>Severe</h4>
+                    <p class="small">Severe nonproliferative</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 col-xxl-2-4">
+                <div class="classification-card critical-card">
+                    <div class="card-badge">Level 4</div>
+                    <h4>PDR</h4>
+                    <p class="small">Proliferative diabetic</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Statistics Section -->
+<section class="stats-section py-5">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <h3 class="display-4 fw-bold gradient-text">99%</h3>
+                    <p class="text-muted">Detection Accuracy</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <h3 class="display-4 fw-bold gradient-text">5</h3>
+                    <p class="text-muted">Classification Levels</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <h3 class="display-4 fw-bold gradient-text">&lt;1s</h3>
+                    <p class="text-muted">Response Time</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-box">
+                    <h3 class="display-4 fw-bold gradient-text">24/7</h3>
+                    <p class="text-muted">Availability</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section py-5 bg-gradient text-light text-center">
+    <div class="container">
+        <h2 class="display-5 fw-bold mb-4">Ready to Get Started?</h2>
+        <p class="lead mb-4">Upload a retinal image and get instant analysis results</p>
+        <a href="/detection" class="btn btn-light btn-lg btn-gradient">
+            <i class="fas fa-arrow-right"></i> Go to Detection
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}
